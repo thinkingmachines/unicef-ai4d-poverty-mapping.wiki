@@ -11,7 +11,7 @@
 ## Scripts
 
 * DHS Preprocessing - convert source dhs data in stata (.DTA) and shape files (for geotagging) into csv and geojson files
-   - module: [povertymapping.dhs_dat_proc]https://github.com/thinkingmachines/unicef-ai4d-poverty-mapping/blob/main/povertymapping/dhs_data_proc.py
+   - module: [povertymapping.dhs_data_proc](https://github.com/thinkingmachines/unicef-ai4d-poverty-mapping/blob/main/povertymapping/dhs_data_proc.py)
    - notebooks: 
       - [test (uses test data)](https://github.com/thinkingmachines/unicef-ai4d-poverty-mapping/blob/main/test-notebooks/explore_dhs.ipynb)
       - [ph (Philippines)](https://github.com/thinkingmachines/unicef-ai4d-poverty-mapping/blob/main/test-notebooks/explore_ph_dhs.ipynb)
